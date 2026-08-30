@@ -22,7 +22,7 @@ export default function AddTodo() {
         onChange={(e) => setInput(e.target.value)} 
         />
         {input.trim() === "" ? null :
-        <button className="bg-[url(./assets/add.png)] bg-no-repeat bg-contain size-[30px] p-2 rounded-lg hover:cursor-pointer" type="submit"></button>
+        <button className="bg-[url(./assets/add.png)] bg-no-repeat bg-contain size-7.5 p-2 rounded-lg hover:cursor-pointer" type="submit"></button>
         }
       </form>
     </div>
